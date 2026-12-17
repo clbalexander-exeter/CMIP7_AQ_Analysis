@@ -1,0 +1,15 @@
+Checking for CMIP7 data
+
+https://www.climate-resource.com/tools/esm-model/cmip7-availability/experiments/esm-scen7-h
+
+Overleaf document
+
+https://www.overleaf.com/project/6b169a2f33ac0ee0929bee63/share#4c8ca8710d8846cfd7ed40f9e0fa74bf0bd8772c2a1f8807 
+
+Github Repository
+
+https://github.com/clbalexander-exeter/CMIP7_AQ_Analysis 
+
+MRI-ESM3-4 link to local ftp server for data
+https://climate.mri-jma.go.jp/pub/atmchem/CMIP7/MRI/ 
+
